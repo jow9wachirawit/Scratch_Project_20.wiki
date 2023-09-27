@@ -50,3 +50,5 @@ Objective เก็บสมองเพื่อ**เพิ่มคะเเ�
 ![ITEM](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/ITEM.png?raw=true)
 ![ITEM1](https://user-images.githubusercontent.com/141803648/267446558-faf5c82b-a8d0-4afb-bdc4-ea78fb3da408.png)
 ![ITEM2](https://user-images.githubusercontent.com/141804351/265727789-a03f5257-e9c9-4c29-a627-2de00c10054f.png)
+
+Link Game: https://scratch.mit.edu/projects/899359660
