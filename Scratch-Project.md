@@ -53,6 +53,8 @@ Objective เก็บสมองเพื่อ**เพิ่มคะเเ�
 
 Link Game: https://scratch.mit.edu/projects/899359660
 
+# สมาชิก
+
 ![IMG_7606](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/820ca568-06e6-4c25-a85d-59f719c58b17)
 
 สมาชิก จากซ้าย-ไปขวา
