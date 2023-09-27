@@ -47,4 +47,4 @@ BOSS ,Enemy
 Objective 
 
 ![ITEM](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/ITEM.png?raw=true)
-
+![ITEM1](https://user-images.githubusercontent.com/141803648/267446660-5c3e00d2-71b1-4b3d-8c18-ecdc56b8194e.png)
