@@ -52,3 +52,13 @@ Objective เก็บสมองเพื่อ**เพิ่มคะเเ�
 ![ITEM2](https://user-images.githubusercontent.com/141804351/265727789-a03f5257-e9c9-4c29-a627-2de00c10054f.png)
 
 Link Game: https://scratch.mit.edu/projects/899359660
+
+![IMG_7606](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/820ca568-06e6-4c25-a85d-59f719c58b17)
+
+สมาชิก จากซ้าย-ไปขวา
+1. นายวชิรวิทย์ ไชยมาตย์ 660612156 (เจ้านาย) หน้าที่ Programmer
+2. นางสาวธนพร ตั้งผดุงสุข 660610762 (ไอติม) หน้าที่ Designer
+3. นางสาวนพรดา กฤษวัฒนานนท์ 660610766 (ฝ้าย) หน้าที่ Project Manager/Designer
+4. นายคณาธิป เชียงทอง 660612139 (ออกัส) หน้าที่ Tester/Programmer
+
+
