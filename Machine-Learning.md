@@ -40,7 +40,8 @@ Pose detection ของ teachable machinea ไม่สามารถตรว
 ![1 5](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/15f87bd1-bb74-4363-a8de-7b060edaadeb)
 
 
-Link เกม Machine Learning
+# Link game Machine Learning
+
 https://drive.google.com/drive/folders/1Jqrg4BwiCW9QXMQPzXvvouBf_bbwo9im?usp=drive_link
 
 # สมาชิก
