@@ -10,3 +10,16 @@
 5. หากผ่านด่านทั้งหมดถือว่าชนะ
 6. คลิปวีดีโอการสอนเล่น https://drive.google.com/file/d/17ZweZ7nCPoqMfZelvOwXkCmb9nGCvfP6/view?usp=drive_link
 
+# Map
+![1 1](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/2ad16a4f-55dd-4892-be50-2a644acd755d)
+
+![1 2](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/0782f901-c649-4062-a021-0321e7881e49)
+
+![1 3](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/1720a03a-4d55-4f94-bd2d-c1cce40416d4)
+
+![1 4](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/91bffe67-7ac3-4d12-b538-0912882d1ce4)
+
+![1 5](https://github.com/KaiZer003/Scratch_Project_20/assets/141804351/15f87bd1-bb74-4363-a8de-7b060edaadeb)
+
+
+
