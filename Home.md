@@ -36,15 +36,16 @@
 
 # BOSS ,Enemy and Objective 
 
-BOSS ,Enemy 
+BOSS ,Enemy การโจมตีของบอสคือการขว้างเลื่อย โดยการโดนทุกอย่าง**ยกเว้นตัวบอส** 1 ครั้งจะ**ทำความเสียหาย 1** กับผู้เล่น
 
 ![BOSS](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS.gif?raw=true)
 ![BOSS0](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS0.gif?raw=true)
 ![BOSS1](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS1.gif?raw=true)
 ![BOSS_ACT](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS_ACTTACK.gif?raw=true)
+![ENEMY1](https://user-images.githubusercontent.com/141803648/266508215-6e710245-b56f-4a53-a800-2e431d6fe53b.png)
 ![ENEMY](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/mob.gif?raw=true)
 
-Objective 
+Objective เก็บสมองเพื่อ**เพิ่มคะเเนน** ประตูสำหรับย้าย**ไปยังช่วงต่อไปของเกม** เเละกระป๋องน้ำเพื่อ **เพิ่มพลังชีวิต**
 
 ![ITEM](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/ITEM.png?raw=true)
 ![ITEM1](https://user-images.githubusercontent.com/141803648/267446558-faf5c82b-a8d0-4afb-bdc4-ea78fb3da408.png)
