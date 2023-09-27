@@ -39,4 +39,7 @@
 ![BOSS](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS.gif?raw=true)
 ![BOSS0](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS0.gif?raw=true)
 ![BOSS1](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS1.gif?raw=true)
+![BOSS_ACT](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/BOSS_ACTTACK.gif?raw=true)
 ![ENEMY](https://github.com/KaiZer003/Scratch_Project_20/blob/main/image/mob.gif?raw=true)
+
+
