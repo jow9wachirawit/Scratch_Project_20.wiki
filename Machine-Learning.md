@@ -8,4 +8,4 @@
 3. เคลื่อนบล็อคสีส้มให้ไปถึงบล็อคสีม่วงเพื่อเปลี่ยนด่าน
 4. อุปสรรคของเกมคือห้ามแตะโดนบล็อคสีแดงและห้ามออกนอกช่องบล็อคสีฟ้า มิฉะนั้นบล็อคสีส้มจะถูกส่งกลับไปยังจุดเริ่มต้น
 5. หากผ่านด่านทั้งหมดถือว่าชนะ
-ตัวอย่าง Game Play: https://drive.google.com/file/d/17ZweZ7nCPoqMfZelvOwXkCmb9nGCvfP6/view?usp=drive_link
+คลิปวีดิโอการสอนเล่น https://drive.google.com/file/d/17ZweZ7nCPoqMfZelvOwXkCmb9nGCvfP6/view?usp=drive_link
